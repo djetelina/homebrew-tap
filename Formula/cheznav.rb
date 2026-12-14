@@ -7,6 +7,12 @@ class Cheznav < Formula
   sha256 "0676202b9d56320d1a7a0ae36501f0dd9cca320533ee09cea9a49a561db11984"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/djetelina/homebrew-tap/releases/download/cheznav-0.4.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "51ceb2f58e172446f23d1faaba520afe4a42e87244cc176d58ccfab08be1d1f4"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "2814f713928740057ec159385c487862fa3d87e93347a5b73718bf28d9058819"
+  end
+
   depends_on "rust" => :build
   depends_on "python@3.15"
 
